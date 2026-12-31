@@ -1,0 +1,4 @@
+/* kk restore 2026-12-22: games/daily/interactive restored as before; no hiding/blocking. Content corrected to book separately. Eastern numerals only. */
+(function(){if(window.__kkRestore)return;window.__kkRestore=1;
+function conv(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){var p=n.parentElement;if(!p)continue;if(['SCRIPT','STYLE','TEXTAREA','CODE','PRE','OPTION'].indexOf(p.tagName)>=0)continue;if(p.closest('svg,[contenteditable=true]'))continue;if(/[0-9]/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(/[0-9]/g,function(c){return '٠١٢٣٤٥٦٧٨٩'[+c]});}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',conv);else conv();setTimeout(conv,500);})();

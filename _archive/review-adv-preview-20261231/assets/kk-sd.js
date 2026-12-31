@@ -1,0 +1,1 @@
+(function(){if(/\/grade(5|6|7|8|9|10|11|11adv)\//.test(location.pathname))return;function f(){var m=/^#s(\d+)-d\d+$/.exec(location.hash);if(m)location.replace('#l'+m[1])}f();addEventListener('hashchange',f)})();
