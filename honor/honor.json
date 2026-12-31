@@ -1,0 +1,294 @@
+{
+ "series": "سؤال الليلة",
+ "date_ar": "٢٧–٣٠ ديسمبر ٢٠٢٦",
+ "updated": "2026-12-30",
+ "top": [
+  {
+   "handle": "umal.banat",
+   "count": 5
+  },
+  {
+   "handle": "aljabri9925",
+   "count": 3
+  },
+  {
+   "handle": "hmdkhld.lhdrmy",
+   "count": 3
+  }
+ ],
+ "questions": [
+  {
+   "grade": "عاشر",
+   "subject": "التربية الإسلامية",
+   "q": "الراية يوم فتح مكة اتاخدت من مين؟",
+   "a": "سعد بن عبادة",
+   "ok": [
+    "hmdkhld.lhdrmy",
+    "aljabri9925",
+    "a6801382",
+    "umal.banat"
+   ],
+   "id": "DhdZ6AGgiVc",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "grade": "عاشر",
+   "subject": "التربية الإسلامية",
+   "q": "الكتب السماوية كلها متفقّة... فإيه اللي يختلف؟",
+   "a": "الأوامر والنواهي",
+   "ok": [
+    "aljabri9925",
+    "raed44105"
+   ],
+   "id": "DhdahFJgi75",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "grade": "عاشر",
+   "subject": "التربية الإسلامية",
+   "q": "دفع فلوس عشان يتقدّم على غيره في وظيفة... ده اسمه إيه؟",
+   "a": "رشوة",
+   "ok": [
+    "alfahdi32",
+    "umal.banat"
+   ],
+   "id": "DhdW9srg8Ft",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "grade": "عاشر",
+   "subject": "التربية الإسلامية",
+   "q": "في الحج: الكتف الأيمن مكشوف والأيسر مغطّى — اسم الحركة إيه؟",
+   "a": "الاضطباع",
+   "ok": [
+    "hmdkhld.lhdrmy",
+    "vr9zi",
+    "umal.banat"
+   ],
+   "id": "DhdWkCBgAQN",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "grade": "عاشر",
+   "subject": "التربية الإسلامية",
+   "q": "طالب نذر يتصدّق لو نجح... ده نذر إيه؟",
+   "a": "نذر طاعة",
+   "ok": [
+    "alfahdi32",
+    "umal.banat"
+   ],
+   "id": "DhdSHargBUl",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "grade": "عاشر",
+   "subject": "التربية الإسلامية",
+   "q": "الأب رجع في هديته لابنه... الحكم إيه؟",
+   "a": "جائز",
+   "ok": [
+    "umal.banat"
+   ],
+   "id": "DhdRtbqAirq",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "grade": "عاشر",
+   "subject": "التربية الإسلامية",
+   "q": "إسقاط الجنين لإنهاء حياته دون عذر شرعي يُطلق عليه...",
+   "a": "الإجهاض",
+   "ok": [
+    "w_997z",
+    "owl.967079",
+    "afs5.15",
+    "7chaluv",
+    "umhamed258",
+    "fiars1977",
+    "khllood982",
+    "707_____zzz",
+    "a_____l_____a____a2011",
+    "aljabri9925",
+    "t_123alhash",
+    "wasan_alhbsy",
+    "9b5_y",
+    "aa.6.ax",
+    "v9.x_q",
+    "i.3bd9",
+    "afy.011",
+    "alr_qte",
+    "abdulla7_246",
+    "ttt_1ii",
+    "sajida123648",
+    "alialmaskari6",
+    "y3m_23",
+    "rm.i76",
+    "sweet_hnaen",
+    "mhmwdbdllhlmswdy",
+    "aktaham_palmer",
+    "nb5t.7",
+    "om__2011__0",
+    "lllss3__",
+    "shahad.s676",
+    "ayman_23_4_2014",
+    "jana43570",
+    "a357162",
+    "basma.rashid0903",
+    "h96760908",
+    "chana_2011_m",
+    "i7flk__",
+    "ghad51514",
+    "hamood2011j",
+    "alrawahi1199",
+    "n4ssr4._",
+    "a6801382",
+    "vlfixn",
+    "yousefshiahp"
+   ],
+   "id": "DhdQOGLgesm",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "grade": "عاشر",
+   "subject": "التربية الإسلامية",
+   "q": "بيع كلية بعد الموت... حرام ولا جائز؟",
+   "a": "حرام",
+   "ok": [
+    "hmdkhld.lhdrmy",
+    "ttx_82.1",
+    "subhiabdullahal",
+    "bshrqx"
+   ],
+   "id": "Dhdc4gRAdm2",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "grade": "تاسع",
+   "subject": "التربية الإسلامية",
+   "q": "الشخص الذي أرسلته قريش لعقد صلح الحديبية هو...",
+   "a": "سهيل بن عمرو",
+   "ok": [
+    "karenafool___",
+    "albara_awladthani",
+    "m__hala_madrid____m"
+   ],
+   "id": "DhdZNeLApwo",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "grade": "تاسع",
+   "subject": "التربية الإسلامية",
+   "q": "رفع الابن صوته في وجه والده من الكبائر، وله صور من صور...",
+   "a": "عقوق الوالدين",
+   "ok": [
+    "jnassra"
+   ],
+   "id": "DhdN37HgxMg",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "grade": "تاسع",
+   "subject": "التربية الإسلامية",
+   "q": "قيمة بيتيجي كل سنة، وكل الناس بتكتب «الأمانة» وهي غلط...",
+   "a": "النزاهة",
+   "ok": [
+    "s__ara89",
+    "albara_awladthani",
+    "m__hala_madrid____m"
+   ],
+   "id": "DhdbcwsArrJ",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "grade": "حادي عشر",
+   "subject": "هذا وطني",
+   "q": "الاسم الذي كان يُطلق على مسند وما حولها حسب التقسيم الداري لعُمان في العصور الإسلامية",
+   "a": "الصير",
+   "ok": [
+    "nar_x26",
+    "fawa1290",
+    "sweetnessinchaos",
+    "_7z_19",
+    "qaboooos",
+    "lqi_qq",
+    "__aapp9",
+    "f.fofo10",
+    "suhayb999__s",
+    "moon7x21",
+    "9rrbma65",
+    "reem97_47",
+    "umnesek",
+    "my_my7228",
+    "_frt.3",
+    "shwq85525",
+    "al.nofly9",
+    "sra_r70",
+    "2zhl9",
+    "2_xxi2",
+    "_36bn",
+    "mljlnyh",
+    "am0l_r12",
+    "kanw.7",
+    "_e41m",
+    "9xilo_l",
+    "ybhk_1",
+    "taif.adill",
+    "penguin.444731"
+   ],
+   "id": "DhdVriBAJ9W",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "DhgdqMzgMhX",
+   "grade": "ثاني عشر",
+   "subject": "الرياضيات المتقدمة",
+   "q": "مساحة القطاع المظلل ٦π سم²، والزاوية المجاورة ٣٠°. أوجد طول نصف القطر.",
+   "a": "٦ سم",
+   "ok": [
+    "wk.jt",
+    "16_malak_queen",
+    "m4t.vip1",
+    "7y__ilx",
+    "haithamalbani",
+    "h7260m",
+    "ab.rm.17",
+    "ek.09l"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "DhgeC6FADIx",
+   "grade": "ثاني عشر",
+   "subject": "الرياضيات الأساسية",
+   "q": "يبيّن الجدول التالي التوزيع الاحتمالي للمتغير (و). أوجد القيمة الدقيقة لـ ت(و).",
+   "a": "٤٫٧",
+   "ok": [
+    "lblwshybdllhbdr",
+    "i_p64",
+    "flnh8883"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "Dhh9m-rgBQA",
+   "grade": "حادي عشر",
+   "subject": "الأحياء",
+   "q": "اذكر نوع الرابطة A، ونوع الرابطة B، وسبب تكتل المجموعات C.",
+   "a": "A أيونية · B ثنائي الكبريتيد · C R غير قطبية تتجمع بالداخل",
+   "ok": [
+    "alm_3mk"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "DhftiYWA_Dk",
+   "grade": "عاشر",
+   "subject": "الأحياء",
+   "q": "الشكل يوضح الجهاز التنفسي في الإنسان. ما الرمز الذي يشير إلى القصبة الهوائية؟ (أ) A (ب) D (ج) E (د) Z",
+   "a": "(ج) E",
+   "ok": [
+    "vznxo_9006"
+   ],
+   "first_seen": "2026-12-28"
+  }
+ ],
+ "period_ar": "٢٧–٢٩ ديسمبر ٢٠٢٦"
+}

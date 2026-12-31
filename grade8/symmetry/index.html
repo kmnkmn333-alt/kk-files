@@ -1,0 +1,429 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><script async src="/assets/kk-nochrome-20261231.js"></script><script async src="/assets/kk-back-20261231.js"></script><script id="kkAF">(function(){if(/pages\.dev$/.test(location.hostname))return;var FB='https://khaled-math-backup.pages.dev';addEventListener('error',function(e){var t=e.target;if(!t||t===window||(t.tagName!=='LINK'&&t.tagName!=='SCRIPT'))return;var u=t.href||t.src;if(!u)return;var x;try{x=new URL(u)}catch(_){return}if(x.origin!==location.origin||t.getAttribute('data-kkaf'))return;if(t.tagName==='LINK'){if(t.rel!=='stylesheet')return;var l=document.createElement('link');l.rel='stylesheet';l.setAttribute('data-kkaf','1');l.href=FB+x.pathname+x.search;document.head.appendChild(l)}else{location.replace(FB+location.pathname+location.search+location.hash)}},true)})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>التماثل في المجسمات</title><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet"><style>:root{--bg:#06222e;--ink:#f6efdc;--mute:#9fb8c4;--line:#1f5a70;--grid:#0b2f3f;--panel:#0d3445;--blue:#19b7a3;--red:#ff5a52;--amber:#f0b429;--green:#22c55e}*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Tajawal,Tahoma,Arial,sans-serif;overflow-x:clip}.band{padding:clamp(22px,3.5vw,48px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}h1{font-size:clamp(30px,4.4vw,46px);line-height:1.1;margin:0 0 6px;font-weight:800;text-wrap:balance}h2{font-size:26px;line-height:1.2;margin:0 0 14px;font-weight:800}.sub{color:var(--mute);margin:0}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 14px}button{font:inherit;color:inherit;cursor:pointer;border-radius:10px;min-height:44px;padding:8px 16px;border:2px solid var(--line);background:var(--bg)}button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}button:hover{border-color:var(--blue)}.chips button[aria-pressed=true],.tabs button[aria-selected=true]{background:var(--blue);border-color:var(--blue);color:#fff}.main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:18px;align-items:stretch}.fig{position:relative;min-height:460px;border-radius:16px;overflow:hidden;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;border:2px solid var(--line);touch-action:none;cursor:grab}.fig>canvas{position:absolute;inset:0;width:100%;height:100%}.hint{position:absolute;bottom:10px;inset-inline-start:12px;font-size:14px;color:var(--mute);background:var(--bg);padding:2px 10px;border-radius:8px;pointer-events:none}.badge{position:absolute;top:12px;inset-inline-start:12px;background:var(--bg);border-radius:10px;padding:6px 12px;font-weight:700;font-size:15px;border:2px solid var(--line)}.panel{background:var(--panel);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:14px}.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.tabs button{padding:8px 6px;font-weight:700;font-size:15px}.big{font-size:clamp(40px,6vw,60px);font-weight:800;line-height:1;color:var(--red)}.big.rot{color:var(--amber)}.row{display:flex;flex-wrap:wrap;gap:8px}.row button{flex:1 1 auto}.primary{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}.primary.rot{background:var(--amber);border-color:var(--amber);color:#14171f}.note{font-size:15px;color:var(--mute);margin:0}.fb{min-height:1.6em;font-weight:700;margin:0}.ok{color:var(--green)}.no{color:var(--red)}.guess button{min-width:48px;padding:8px 10px;flex:0 0 auto}.guess button.right{background:var(--green);border-color:var(--green);color:#fff}.guess button.wrong{background:var(--red);border-color:var(--red);color:#fff}label.tog{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}label.tog input{width:22px;height:22px;accent-color:var(--red)}[hidden]{display:none!important}.defs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.defs h3{margin:0 0 4px;font-size:20px}.defs p{margin:0;color:var(--mute)}.defs .k{display:inline-block;width:14px;height:14px;border-radius:4px;margin-inline-end:8px;vertical-align:-1px}table{border-collapse:collapse;width:100%;font-size:16px}th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:start}th{font-weight:700;color:var(--mute);font-size:15px}td.n{font-weight:800;font-size:18px}.scroll{overflow-x:auto}@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.fig{min-height:380px}.defs{grid-template-columns:minmax(0,1fr);gap:16px}}@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;white-space:normal;color:var(--mute);font-weight:400;font-size:14px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}.modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.modes button{font-size:15px;padding:8px 6px;font-weight:700}.modes button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute)}.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}.verdict{font-weight:800;font-size:19px;margin:0;min-height:1.5em}input[type=range]{width:100%;height:32px;accent-color:var(--red)}.sl{display:grid;gap:2px}.sl span{display:flex;justify-content:space-between;font-size:15px}.tool{display:grid;gap:10px;border-top:2px solid var(--line);padding-top:12px}@media(max-width:600px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}.kk-head{padding:18px max(5vw,16px) 0}.kk-head h1{margin-top:10px}.kk-home{display:inline-block;background:var(--panel);border:2px solid var(--line);color:var(--ink);text-decoration:none;border-radius:10px;padding:8px 16px;font-weight:700;min-height:44px}.kk-home:hover{border-color:var(--amber)}.kk-foot{color:var(--mute);text-align:center;font-size:14px;padding:18px}</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script><script src="/classroom/assets/kk-sup.js"></script><script src="/classroom/assets/kk-pi.js"></script><script src="/exam/assets/kk-hat.js"></script><style id="kk-naskh">@font-face{font-family:'Tahoma';src:url(/assets/kk-digits.ttf) format('truetype');font-weight:100 900;unicode-range:U+0660-0669,U+066B;size-adjust:122%}@font-face{font-family:'Tahoma';src:local('Tahoma');font-weight:100 900}@font-face{font-family:'Segoe UI';src:url(/assets/kk-digits.ttf) format('truetype');font-weight:100 900;unicode-range:U+0660-0669,U+066B;size-adjust:122%}@font-face{font-family:'Segoe UI';src:local('Segoe UI');font-weight:100 900}@font-face{font-family:'Arial';src:url(/assets/kk-digits.ttf) format('truetype');font-weight:100 900;unicode-range:U+0660-0669,U+066B;size-adjust:122%}@font-face{font-family:'Arial';src:local('Arial');font-weight:100 900}@font-face{font-family:'Tajawal';src:url(/assets/kk-digits.ttf) format('truetype');font-weight:100 900;font-style:normal;unicode-range:U+0660-0669,U+066B;size-adjust:122%}@font-face{font-family:'Tajawal';src:url(/assets/kk-digits.ttf) format('truetype');font-weight:400;font-style:normal;unicode-range:U+0660-0669,U+066B;size-adjust:122%}@font-face{font-family:'Tajawal';src:url(/assets/kk-digits.ttf) format('truetype');font-weight:500;font-style:normal;unicode-range:U+0660-0669,U+066B;size-adjust:122%}@font-face{font-family:'Tajawal';src:url(/assets/kk-digits.ttf) format('truetype');font-weight:700;font-style:normal;unicode-range:U+0660-0669,U+066B;size-adjust:122%}@font-face{font-family:'Tajawal';src:url(/assets/kk-digits.ttf) format('truetype');font-weight:800;font-style:normal;unicode-range:U+0660-0669,U+066B;size-adjust:122%}</style><style id="cmp-dir-fix">[data-v="<"],[data-v=">"]{direction:ltr!important;unicode-bidi:isolate!important}[data-v="≤"],[data-v="≥"],[data-v="≠"]{direction:ltr!important;unicode-bidi:isolate!important}[data-cmpfix]{direction:ltr!important;unicode-bidi:isolate!important}[data-cmpfix] bdi{unicode-bidi:isolate!important}</style><style id="kk-unify">/* توحيد مقياس الخط:العربي والرموز بنفس الحجم، العربي بولد فقط */ body{font-size:16px !important;font-weight:700;line-height:1.75}p,li,td,th,div.ln,div.bx,div.q{font-size:16px !important}.d,.g,.mx,.mc,.nc,.fr{font-size:16px !important;font-weight:400 !important}.mn{font-weight:400 !important}h1{font-size:26px !important}h2{font-size:22px !important}h3{font-size:19px !important}</style><style>html body .sm-qt .mx,html body .sm-o .mx,html body .qt .mx,html body .opt .mx,html body .ans .mx,html body .why .mx{font-size:1em!important}html body .sm-qt .nw,html body .sm-o .nw{font-size:1em!important}html body .sm-qt sup.mx-sup.mx-sup,html body .sm-o sup.mx-sup.mx-sup{font-size:.78em!important}html body .sm-qt .tk.tk,html body .sm-o .tk.tk{font-size:1em!important;font-weight:600!important}html body .sm-qt .limx.limx,html body .sm-o .limx.limx{font-size:1.05em!important}html body .limx .klim .kls{font-size:.88em!important}html body .limx .klf{font-size:1.1em!important}html body .sm-qt .cap.cap,html body .qt .cap.cap{font-size:.9em!important}html body .pp-mk{font-size:15px!important}</style><style id="kk-qr-print">/*kk-wm-screen-under*/#kkWM,#kkPW,.wm,[class*="watermark"],[id*="watermark"]{z-index:-1!important;pointer-events:none!important}@media print{@page{size:A4;margin:10mm 10mm 12mm}html,body{background:#fff!important;background-image:none!important}body:not(:has(#kkWM,#kkQF,#kkPW))::before{content:"الأستاذ خالد كمال\A khaled-math.surge.sh"!important;white-space:pre!important;position:fixed!important;top:50%!important;left:50%!important;z-index:-1!important;transform:translate(-50%,-50%) rotate(-30deg)!important;text-align:center!important;font:800 52px/1.5 Tajawal,system-ui,sans-serif!important;color:rgba(31,42,90,.07)!important;pointer-events:none!important}body:not(:has(#kkQF,#kkPrintFoot))::after{content:""!important;position:fixed!important;bottom:0!important;left:0!important;width:15mm!important;height:15mm!important;z-index:999!important;pointer-events:none!important;background-color:#fff!important;background-image:url(/assets/kk-qr.svg)!important;background-repeat:no-repeat!important;background-position:center!important;background-size:contain!important;border:1px solid #ccd!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}#kkWM,#kkPW,.wm,[class*="watermark"],[id*="watermark"]{z-index:-1!important;pointer-events:none!important}.paper,.q,.box,.card{background-color:transparent!important}}</style><style id="kk-option-colors">/* تناسق ألوان الخيارات:الإجابة واضحة دائمًا */ .opt{background:#0d3445!important;color:#f6efdc!important;border-color:#1f5a70!important;opacity:1!important}.opt *:not(.lv):not(.lv-e):not(.lv-m):not(.lv-h):not(.ix-lvl){color:inherit!important;opacity:1!important;text-shadow:none!important}.opt svg text{fill:currentColor!important}.opt.ok{background:#15803d!important;border-color:#15803d!important;color:#fff!important}.opt.no,.opt.bad{background:#b91c1c!important;border-color:#b91c1c!important;color:#fff!important}.opt.kksel{background:#164a5f!important;border-color:#f0b429!important;color:#f6efdc!important}.sm-o{background:#fff!important;color:#16222a!important;border-color:#94a3ab!important;opacity:1!important}.sm-o>span,.sm-o>span *:not(.lv):not(.ix-lvl){color:inherit!important;opacity:1!important;text-shadow:none!important}.sm-o svg text{fill:currentColor!important}.sm-o.ok{background:#e7f8ec!important;color:#14532d!important}.sm-o.bad{background:#fdecec!important;color:#7f1d1d!important}@media print{.opt,.sm-o{background:#fff!important;color:#000!important;border-color:#000!important}}</style><style id="kk-option-big-bold">/* أرقام الخيارات أكبر شوية وبولد:نفس السؤال واللي زيه */ .opt{font-size:clamp(20px,4.6vw,23px)!important;font-weight:900!important;max-width:100%}.opt .expr,.opt .num{font-size:1.08em!important;font-weight:900!important}.sm-o{font-size:1.1em!important;font-weight:900!important}.sm-o .expr,.sm-o .num{font-size:1.12em!important;font-weight:900!important}</style></head><body><header class="kk-head"><div class="wrap"><a class="kk-home" href="/grade8/s2/#solids">🏠 الصف الثامن</a><h1>🪞 التماثل في المجسمات</h1><p class="sub">الصف الثامن · الفصل الدراسي الثاني · أداة تفاعلية: اختر مجسّمًا، أدِره بالسحب، واكتشف مستويات تماثله واختبرها بالمرآة.</p></div></header><section class="band"><div class="wrap"><div class="chips" id="chips" role="group" aria-label="المجسمات"></div><div class="main"><div class="fig" id="fig" aria-label="عرض ثلاثي الأبعاد للمجسم"><div class="badge" id="badge"></div><div class="hint">اسحب لتدوير المجسم</div></div><div class="panel"><div class="tabs" role="tablist"><button role="tab" id="t-planes" aria-selected="true">مستويات التماثل</button><button role="tab" id="t-try" aria-selected="false">جرّب بنفسك</button><button role="tab" id="t-rot" aria-selected="false">التماثل الدوراني</button><button role="tab" id="t-quiz" aria-selected="false">اختبر نفسك</button></div><div id="p-planes"><p style="margin:0 0 6px"><b>خمّن أولًا:</b> كم مستوى تماثل لهذا المجسم؟</p><div class="row guess" id="guess"></div><p class="fb" id="guessFb"></p><div class="big" id="pCount" hidden></div><p class="note" id="pText"></p><div class="row" style="margin-top:10px"><button class="primary" id="nextPlane">اعرض مستوى التماثل التالي</button><button id="allPlanes">اعرض الكل</button></div></div><div id="p-try" hidden><p style="margin:0">حرّك المستوى الأحمر، ثم اضغط «اختبار المرآة» لتعرف هل هو مستوى تماثل.</p><label class="sl"><span>اتجاه المستوى <b id="aVal">٠°</b></span><input type="range" id="aR" min="0" max="345" step="15" value="0"></label><label class="sl"><span>ميل المستوى <b id="tVal">٠°</b></span><input type="range" id="tR" min="0" max="90" step="15" value="0"></label><p class="note">الميل ٠° يعني مستوًى رأسيًا، و٩٠° يعني مستوًى أفقيًا.</p></div><div id="p-rot" hidden><p style="margin:0">المحور الأصفر يمر بمركز المجسم. دوّر المجسم حوله وعُدّ كم مرة ينطبق على وضعه الأصلي (الإطار المتقطع) خلال دورة كاملة ٣٦٠°.</p><div class="big rot" id="rCount">٠</div><p class="note" id="rText"></p><div class="row"><button class="primary rot" id="rotStep">دوّر</button><button id="rotReset">ابدأ من جديد</button></div><p class="fb" id="rFb"></p></div><div id="p-quiz" hidden><p style="margin:0" id="qQ"></p><p style="margin:0;font-weight:700">هل المستوى الأحمر مستوى تماثل للمجسم؟</p><div class="row"><button class="primary" id="qYes">نعم</button><button id="qNo">لا</button></div><p class="fb" id="qFb"></p><div class="row"><button id="qNext">سؤال جديد</button></div><p style="margin:0">النتيجة: <b id="qScore">٠ من ٠</b></p></div><div class="tool" id="tool" hidden><div class="modes" role="group" aria-label="طريقة العرض"><button data-m="show" aria-pressed="true">المستوى</button><button data-m="split" aria-pressed="false">افصل النصفين</button><button data-m="mirror" aria-pressed="false">اختبار المرآة</button></div><div class="legend" id="legend"></div><p class="verdict" id="verdict"></p></div></div></div></div></section><section class="band" style="background:var(--panel)"><div class="wrap"><h2>تذكّر</h2><div class="defs"><div><h3><span class="k" style="background:var(--red)"></span>مستوى التماثل</h3><p>مستوى يقسم المجسم إلى جزأين متطابقين، كل جزء منهما صورة للآخر في المرآة. للتحقق: اعكس أحد النصفين في المستوى، فإن انطبق على النصف الآخر تمامًا فهو مستوى تماثل.</p></div><div><h3><span class="k" style="background:var(--amber)"></span>محور التماثل الدوراني</h3><p>مستقيم يدور حوله المجسم فينطبق على نفسه قبل أن يكمل دورة كاملة.</p></div><div><h3><span class="k" style="background:var(--blue)"></span>رتبة التماثل الدوراني</h3><p>عدد المرات التي ينطبق فيها المجسم على نفسه خلال دورة كاملة ٣٦٠° حول المحور.</p></div></div></div></section><section class="band"><div class="wrap"><h2>ملخص المجسمات</h2><div class="scroll"><table class="stack" id="sum"><thead><tr><th>المجسم</th><th>عدد مستويات التماثل</th><th>المحور المعروض</th><th>رتبة التماثل الدوراني</th></tr></thead><tbody></tbody></table></div></div></section><script src="https://kmnkmn333-alt.github.io/kk-files/three.min.js"></script><script>{
+const ar=s=>String(s).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const V=(x,y,z)=>new THREE.Vector3(x,y,z).normalize();
+const D=Math.PI/180;
+const nrm=(a,t)=>V(Math.cos(a*D)*Math.cos(t*D),Math.sin(t*D),-Math.sin(a*D)*Math.cos(t*D));
+const vert=a=>nrm(a,0);
+const INF='لا نهائي';
+const UP=new THREE.Vector3(0,1,0);
+const S=[
+{id:'cube',name:'المكعب',geo:()=>new THREE.BoxGeometry(1.7,1.7,1.7),
+planes:[[1,0,0],[0,1,0],[0,0,1],[1,1,0],[1,-1,0],[1,0,1],[1,0,-1],[0,1,1],[0,1,-1]].map(a=>V(...a)),count:9,
+axis:V(0,1,0),order:4,axisTxt:'يمر بمركزي وجهين متقابلين',decoys:[V(1,2,0),V(2,1,1)],
+txt:'٣ مستويات توازي الأوجه، و٦ مستويات قطرية يمر كل منها بحرفين متقابلين.'},
+{id:'cuboid',name:'متوازي المستطيلات',geo:()=>new THREE.BoxGeometry(2.3,1.2,1.5),
+planes:[V(1,0,0),V(0,1,0),V(0,0,1)],count:3,axis:V(0,1,0),order:2,axisTxt:'يمر بمركزي وجهين متقابلين',
+decoys:[V(1,0,1),V(0,1,1),V(1,0,-1)],txt:'٣ مستويات، كل مستوى يوازي وجهين متقابلين. المستويات القطرية ليست مستويات تماثل لأن الأوجه غير مربعة.'},
+{id:'tri',name:'المنشور الثلاثي',geo:()=>new THREE.CylinderGeometry(1.15,1.15,1.7,3),
+planes:[vert(0),vert(120),vert(240),V(0,1,0)],count:4,axis:V(0,1,0),order:3,axisTxt:'يمر بمركزي القاعدتين المثلثتين',
+decoys:[vert(90),vert(30),V(1,1,0)],txt:'٣ مستويات رأسية يمر كل منها برأس من رؤوس المثلث ومنتصف الضلع المقابل، ومستوى أفقي يوازي القاعدتين. (القاعدة مثلث متطابق الأضلاع)'},
+{id:'hex',name:'المنشور السداسي',geo:()=>new THREE.CylinderGeometry(1.1,1.1,1.5,6),
+planes:[0,30,60,90,120,150].map(vert).concat([V(0,1,0)]),count:7,axis:V(0,1,0),order:6,axisTxt:'يمر بمركزي القاعدتين السداسيتين',
+decoys:[vert(15),nrm(0,45)],txt:'٦ مستويات رأسية (٣ تمر برؤوس متقابلة، و٣ تمر بمنتصفات أضلاع متقابلة)، ومستوى أفقي واحد. (القاعدة سداسي منتظم)'},
+{id:'pyr',name:'الهرم الرباعي',geo:()=>new THREE.ConeGeometry(1.25,1.9,4),
+planes:[V(1,0,0),V(0,0,1),V(1,0,1),V(1,0,-1)],count:4,axis:V(0,1,0),order:4,axisTxt:'يمر بالرأس ومركز القاعدة المربعة',
+decoys:[V(0,1,0),vert(15),nrm(0,30)],txt:'٤ مستويات رأسية تمر جميعها بالرأس: ٢ عبر قطري القاعدة المربعة، و٢ عبر منتصفات أضلاعها. لا يوجد مستوى أفقي لأن القمة لا تشبه القاعدة.'},
+{id:'tet',name:'الهرم الثلاثي المنتظم',geo:()=>new THREE.TetrahedronGeometry(1.45),
+planes:[[1,1,0],[1,-1,0],[1,0,1],[1,0,-1],[0,1,1],[0,1,-1]].map(a=>V(...a)),count:6,axis:V(1,1,1),order:3,axisTxt:'يمر برأس ومركز الوجه المقابل',
+decoys:[V(1,0,0),V(0,0,1)],txt:'٦ مستويات، كل مستوى يمر بأحد الأحرف وبمنتصف الحرف المقابل له. (جميع أوجهه مثلثات متطابقة الأضلاع)'},
+{id:'cyl',name:'الأسطوانة',geo:()=>new THREE.CylinderGeometry(.95,.95,1.8,72),
+planes:[vert(0),vert(45),vert(90),vert(135),V(0,1,0)],count:INF,axis:V(0,1,0),order:INF,axisTxt:'يمر بمركزي القاعدتين الدائريتين',
+decoys:[nrm(0,45),nrm(90,30)],txt:'عدد لا نهائي: أي مستوى رأسي يمر بمحور الأسطوانة مستوى تماثل، إضافة إلى المستوى الأفقي في المنتصف.'},
+{id:'cone',name:'المخروط',geo:()=>new THREE.ConeGeometry(1.1,1.9,72),
+planes:[vert(0),vert(45),vert(90),vert(135)],count:INF,axis:V(0,1,0),order:INF,axisTxt:'يمر بالرأس ومركز القاعدة',
+decoys:[V(0,1,0),nrm(0,45)],txt:'عدد لا نهائي: أي مستوى رأسي يمر بالرأس ومركز القاعدة. المستوى الأفقي ليس مستوى تماثل.'},
+{id:'sph',name:'الكرة',geo:()=>new THREE.SphereGeometry(1.15,40,28),
+planes:[V(1,0,0),V(0,1,0),V(1,1,1),nrm(60,30)],count:INF,axis:V(0,1,0),order:INF,axisTxt:'أي قطر من أقطارها',
+decoys:[],txt:'عدد لا نهائي: كل مستوى يمر بمركز الكرة مستوى تماثل لها.'}
+];
+function isSym(s,n){
+if(s.id==='sph')return true;
+if(s.id==='cyl')return Math.abs(n.y)<1e-3||Math.abs(n.y)>.999;
+if(s.id==='cone')return Math.abs(n.y)<1e-3;
+return s.planes.some(p=>Math.abs(p.dot(n))>.999);
+}
+/* ---------- scene ---------- */
+const $=id=>document.getElementById(id);
+const fig=$('fig');
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.localClippingEnabled=true;
+fig.prepend(renderer.domElement);
+const scene=new THREE.Scene();
+const cam=new THREE.PerspectiveCamera(38,1,.1,100);
+scene.add(new THREE.HemisphereLight(0xffffff,0x334466,.85));
+const dl=new THREE.DirectionalLight(0xffffff,.7);dl.position.set(3,5,4);scene.add(dl);
+const group=new THREE.Group();scene.add(group);
+const ghostGroup=new THREE.Group();scene.add(ghostGroup);
+const planeGroup=new THREE.Group();group.add(planeGroup);
+const clipA=new THREE.Plane(),clipB=new THREE.Plane(),clipR=new THREE.Plane();
+const DS=THREE.DoubleSide;
+const po={polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1};
+const matA=new THREE.MeshStandardMaterial({color:0x4f8dff,roughness:.55,side:DS,...po});
+const matB=new THREE.MeshStandardMaterial({color:0xa9c8ff,roughness:.6,side:DS,...po});
+const matBg=new THREE.MeshBasicMaterial({color:0x4f8dff,transparent:true,opacity:.14,depthWrite:false,side:DS});
+const matR=new THREE.MeshStandardMaterial({color:0xf0b429,roughness:.5,transparent:true,opacity:.62,depthWrite:false,side:DS});
+const eA=new THREE.LineBasicMaterial({color:0xd7e6ff}),eB=new THREE.LineBasicMaterial({color:0xd7e6ff}),eR=new THREE.LineBasicMaterial({color:0x8a6a1f});
+const matGhost=new THREE.LineDashedMaterial({color:0xf0b429,dashSize:.09,gapSize:.06});
+const matPlane=new THREE.MeshBasicMaterial({color:0xff5a52,transparent:true,opacity:.22,side:DS,depthWrite:false});
+const matPlaneAll=new THREE.MeshBasicMaterial({color:0xff5a52,transparent:true,opacity:.09,side:DS,depthWrite:false});
+const matRed=new THREE.MeshBasicMaterial({color:0xff5a52});
+const matGrid=new THREE.LineBasicMaterial({color:0xff5a52,transparent:true,opacity:.35});
+const axisMat=new THREE.MeshBasicMaterial({color:0xf0b429});
+const unitCyl=new THREE.CylinderGeometry(1,1,1,6);
+function tube(a,b,r,mat){const m=new THREE.Mesh(unitCyl,mat),d=b.clone().sub(a),L=d.length();
+m.scale.set(r,L,r);m.position.copy(a).add(b).multiplyScalar(.5);m.quaternion.setFromUnitVectors(UP,d.normalize());return m}
+let geo,R=1,size=2,meshA,meshB,edgesA,edgesB,rGroup,secA,secB,axisObj;
+function build(){
+group.quaternion.identity();
+group.children.filter(o=>o!==planeGroup).forEach(o=>group.remove(o));
+ghostGroup.clear();if(axisObj)scene.remove(axisObj);
+geo=cur.geo();geo.computeBoundingSphere();R=geo.boundingSphere.radius;size=R*2.25;
+const eg=new THREE.EdgesGeometry(geo,25);
+meshA=new THREE.Mesh(geo,matA);edgesA=new THREE.LineSegments(eg,eA);
+meshB=new THREE.Mesh(geo,matB);edgesB=new THREE.LineSegments(eg,eB);
+rGroup=new THREE.Group();rGroup.add(new THREE.Mesh(geo,matR),new THREE.LineSegments(eg,eR));rGroup.matrixAutoUpdate=false;
+secA=new THREE.Group();secB=new THREE.Group();
+group.add(meshA,edgesA,meshB,edgesB,rGroup,secA,secB);
+const ge=new THREE.LineSegments(eg,matGhost);ge.computeLineDistances();ghostGroup.add(ge);
+const L=size*.95,ax=tube(new THREE.Vector3(0,-L/2,0),new THREE.Vector3(0,L/2,0),.03,axisMat);
+const c1=new THREE.Mesh(new THREE.SphereGeometry(.07,12,8),axisMat),c2=c1.clone();c1.position.y=L/2;c2.position.y=-L/2;
+axisObj=new THREE.Group();axisObj.add(ax,c1,c2);axisObj.quaternion.setFromUnitVectors(UP,cur.axis);scene.add(axisObj);axisObj.visible=ghostGroup.visible=tab==="rot";
+}
+function planeMesh(n,all){
+const g=new THREE.Group(),h=size/2;
+g.add(new THREE.Mesh(new THREE.PlaneGeometry(size,size),all?matPlaneAll:matPlane));
+const c=[[-h,-h],[h,-h],[h,h],[-h,h]].map(a=>new THREE.Vector3(a[0],a[1],0));
+if(!all){for(let i=0;i<4;i++)g.add(tube(c[i],c[(i+1)%4],.018,matRed));
+const pts=[];for(let k=1;k<6;k++){const u=-h+k*size/6;pts.push(new THREE.Vector3(u,-h,0),new THREE.Vector3(u,h,0),new THREE.Vector3(-h,u,0),new THREE.Vector3(h,u,0))}
+g.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(pts),matGrid));}
+else{g.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(c),matRed));}
+g.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),n);return g;
+}
+function section(n,into){
+into.clear();const g=geo.index?geo.toNonIndexed():geo,p=g.attributes.position,v=[0,1,2].map(()=>new THREE.Vector3());
+for(let i=0;i<p.count;i+=3){
+for(let k=0;k<3;k++)v[k].fromBufferAttribute(p,i+k);
+const d=v.map(x=>{const t=n.dot(x);return Math.abs(t)<1e-6?1e-6:t}),pts=[];
+for(let k=0;k<3;k++){const j=(k+1)%3;if(d[k]*d[j]<0)pts.push(v[k].clone().lerp(v[j],d[k]/(d[k]-d[j])))}
+if(pts.length===2&&pts[0].distanceTo(pts[1])>1e-4)into.add(tube(pts[0],pts[1],.026,matRed));
+}
+}
+/* ---------- state ---------- */
+let cur=S[0],tab='planes',shown=-1,all=false,mode='show',plane=null;
+let az=0.75,el=0.42,auto=true,tAz=null,tEl=null,anim=null,turns=0,baseAng=0;
+let split=0,splitT=0,mir=null;
+function setClip(m,c,on){m.clippingPlanes=on?[c]:[];m.needsUpdate=true}
+function showPlane(n,opts={}){
+plane=n?n.clone():null;mir=null;$('verdict').textContent='';
+planeGroup.clear();secA.clear();secB.clear();
+const list=n?[n]:(opts.list||[]);
+list.forEach(x=>planeGroup.add(planeMesh(x,!n)));
+if(n){section(n,secA);section(n,secB);if(!opts.keepView)viewPlane(n)}
+applyMode();
+}
+function applyMode(){
+const on=!!plane&&tab!=='rot';
+$('tool').hidden=!on;
+document.querySelectorAll('.modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode));
+[matA,eA].forEach(m=>setClip(m,clipA,on));[matB,matBg,eB].forEach(m=>setClip(m,clipB,on));[matR,eR].forEach(m=>setClip(m,clipR,on));
+meshB.visible=edgesB.visible=on;secA.visible=on;secB.visible=on&&mode==='split';
+meshB.material=mode==='mirror'?matBg:matB;
+rGroup.visible=false;splitT=on&&mode==='split'?R*.55:0;
+if(on&&mode==='mirror'){mir={t0:performance.now()};rGroup.visible=true}
+const lg={show:[['#2f74ff','النصف الأول'],['#9cc0ff','النصف الثاني'],['#e6261f','مستوى التماثل ومقطعه']],
+split:[['#2f74ff','النصف الأول'],['#9cc0ff','النصف الثاني'],['#e6261f','المقطع في كل نصف']],
+mirror:[['#2f74ff','النصف الأول'],['#ffb400','صورته في المرآة'],['#08245e','حدود النصف الثاني']]}[mode];
+$('legend').innerHTML=lg.map(x=>`<span><i style="background:${x[0]}"></i>${x[1]}</span>`).join('');
+updateClips();
+}
+function updateClips(){
+if(!plane)return;const n=plane;
+clipA.set(n,-split);clipB.set(n.clone().negate(),-split);
+meshA.position.copy(n).multiplyScalar(split);edgesA.position.copy(meshA.position);secA.position.copy(meshA.position);
+meshB.position.copy(n).multiplyScalar(-split);edgesB.position.copy(meshB.position);secB.position.copy(meshB.position);
+}
+function setMirror(t){
+const n=plane,k=2*t,m=new THREE.Matrix4().set(
+1-k*n.x*n.x,-k*n.x*n.y,-k*n.x*n.z,0,-k*n.y*n.x,1-k*n.y*n.y,-k*n.y*n.z,0,-k*n.z*n.x,-k*n.z*n.y,1-k*n.z*n.z,0,0,0,0,1);
+rGroup.matrix.copy(m);rGroup.matrixWorldNeedsUpdate=true;
+const s=1-2*t;rGroup.visible=Math.abs(s)>.03;clipR.set(n.clone().multiplyScalar(Math.sign(s)),0);
+}
+function mirrorDone(){
+const ok=isSym(cur,plane),v=$('verdict');
+v.className='verdict '+(ok?'ok':'no');
+v.textContent=ok?'✓ انطبقت الصورة على النصف الثاني تمامًا: هذا مستوى تماثل.':'✗ لم تنطبق الصورة على النصف الثاني: هذا ليس مستوى تماثل.';
+}
+function viewPlane(n){
+let w=new THREE.Vector3().crossVectors(n,UP);if(w.lengthSq()<1e-3)w.set(1,0,0).cross(n);w.normalize();
+const d=n.clone().multiplyScalar(.55).add(w.multiplyScalar(.75)).add(new THREE.Vector3(0,.45,0)).normalize();
+tAz=Math.atan2(d.x,d.z);tEl=Math.asin(Math.max(-.9,Math.min(.9,d.y)));auto=false;
+}
+document.querySelector('.modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.m;applyMode()});
+/* ---------- planes tab ---------- */
+function renderPlanes(){
+const fin=cur.count!==INF,pc=$('pCount');
+if(all){pc.hidden=false;pc.textContent=fin?ar(cur.count):INF;$('pText').textContent=cur.txt+' اختر «اعرض مستوى التماثل التالي» لفحص كل مستوى على حدة.';
+let list=cur.planes;if(!fin){list=[];for(let k=0;k<12;k++)list.push(vert(k*15));if(cur.id==='cyl')list.push(V(0,1,0));if(cur.id==='sph')for(let k=1;k<6;k++)list.push(nrm(k*30,k*15))}
+showPlane(null,{list})}
+else if(shown>=0){pc.hidden=false;const tot=cur.planes.length;
+pc.textContent=fin?ar(shown+1)+' من '+ar(tot):'مثال '+ar(shown+1);
+$('pText').textContent=fin?(shown+1===tot?'هذه كل المستويات. '+cur.txt:'جرّب «افصل النصفين» و«اختبار المرآة» لتتأكد.'):cur.txt;
+showPlane(cur.planes[shown])}
+else{pc.hidden=true;$('pText').textContent='اضغط «اعرض مستوى التماثل التالي» لترى المستويات واحدًا تلو الآخر.';showPlane(null)}
+}
+function buildGuess(){
+$('guess').innerHTML=[1,2,3,4,5,6,7,8,9,INF].map(o=>`<button data-g="${o}">${o===INF?'∞':ar(o)}</button>`).join('');
+$('guessFb').textContent='';$('guessFb').className='fb';
+}
+$('guess').addEventListener('click',e=>{
+const b=e.target.closest('button');if(!b)return;
+const right=String(cur.count)===b.dataset.g,fb=$('guessFb');
+b.classList.add(right?'right':'wrong');fb.className='fb '+(right?'ok':'no');
+fb.textContent=right?'إجابة صحيحة! تحقق منها بعرض المستويات.':'حاول مرة أخرى، أو اعرض المستويات لتعدّها.';
+if(right){all=true;shown=-1;renderPlanes()}
+});
+$('nextPlane').onclick=()=>{all=false;shown=(shown+1)%cur.planes.length;mode='show';renderPlanes()};
+$('allPlanes').onclick=()=>{all=true;shown=-1;renderPlanes()};
+/* ---------- try tab ---------- */
+function renderTry(keep){
+const a=+$('aR').value,t=+$('tR').value;$('aVal').textContent=ar(a)+'°';$('tVal').textContent=ar(t)+'°';
+if(mode==='mirror')mode='show';showPlane(nrm(a,t),{keepView:keep});
+}
+$('aR').oninput=()=>renderTry(true);$('tR').oninput=()=>renderTry(true);
+/* ---------- rotation tab ---------- */
+function renderRot(){
+showPlane(null);const fin=cur.order!==INF;
+$('rCount').textContent=ar(turns);
+$('rText').textContent='المحور '+cur.axisTxt+'. '+(fin?'كل دورة بزاوية '+ar(360/cur.order)+'° تجعله ينطبق على نفسه.':'ينطبق على نفسه عند الدوران بأي زاوية.');
+$('rotStep').textContent=fin?'دوّر بزاوية '+ar(360/cur.order)+'°':'دوّر بزاوية عشوائية';
+}
+$('rotStep').onclick=()=>{if(anim)return;const fin=cur.order!==INF,step=fin?2*Math.PI/cur.order:(20+Math.random()*70)*D;anim={from:baseAng,to:baseAng+step,t0:performance.now()}};
+$('rotReset').onclick=()=>{turns=0;baseAng=0;anim=null;group.quaternion.identity();$('rFb').textContent='';renderRot()};
+function finishTurn(){
+turns++;const fin=cur.order!==INF,fb=$('rFb');
+if(fin&&turns>cur.order){turns=1;fb.textContent=''}
+$('rCount').textContent=ar(turns);
+if(fin&&turns===cur.order){fb.className='fb ok';fb.textContent='عاد إلى وضعه الأصلي بعد '+ar(turns)+' دورات جزئية. رتبة التماثل الدوراني = '+ar(cur.order)+'.'}
+else if(!fin){fb.className='fb ok';fb.textContent='انطبق على نفسه مرة أخرى! رتبة التماثل الدوراني لا نهائية.'}
+else{fb.className='fb';fb.textContent='انطبق على نفسه. استمر في التدوير.'}
+}
+/* ---------- quiz tab ---------- */
+let score=0,asked=0,q=null;
+function newQ(){
+const s=S[Math.floor(Math.random()*S.length)];
+let n;if(!s.decoys.length||Math.random()<.5)n=s.planes[Math.floor(Math.random()*s.planes.length)];
+else n=s.decoys[Math.floor(Math.random()*s.decoys.length)];
+q={s,n,yes:isSym(s,n),done:false};
+if(cur!==s){cur=s;markChip();build()}
+$('qQ').textContent='المجسم: '+s.name;$('qFb').textContent='';$('badge').textContent=cur.name;
+mode='show';showPlane(n);$('tool').hidden=true;
+}
+function answer(a){
+if(!q||q.done)return;q.done=true;asked++;const right=a===q.yes;if(right)score++;
+const fb=$('qFb');fb.className='fb '+(right?'ok':'no');
+fb.textContent=(right?'صحيح! ':'ليس تمامًا. ')+'لنتحقق باختبار المرآة:';
+$('qScore').textContent=ar(score)+' من '+ar(asked);mode='mirror';applyMode();
+}
+$('qYes').onclick=()=>answer(true);$('qNo').onclick=()=>answer(false);$('qNext').onclick=newQ;
+/* ---------- tabs & chips ---------- */
+function markChip(){document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===cur.id))}
+$('chips').innerHTML=S.map(s=>`<button data-id="${s.id}" aria-pressed="false">${s.name}</button>`).join('');
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=S.find(s=>s.id===b.dataset.id);markChip();build();reset()});
+const TABS=['planes','try','rot','quiz'];
+function reset(){
+shown=-1;all=false;turns=0;baseAng=0;anim=null;mode='show';group.quaternion.identity();$('rFb').textContent='';
+axisObj.visible=ghostGroup.visible=tab==='rot';$('badge').textContent=cur.name;
+if(tab==='planes'){buildGuess();renderPlanes()}
+else if(tab==='try')renderTry(false);
+else if(tab==='rot')renderRot();
+else newQ();
+}
+TABS.forEach(t=>$('t-'+t).onclick=()=>{
+tab=t;TABS.forEach(x=>{$('p-'+x).hidden=x!==t;$('t-'+x).setAttribute('aria-selected',x===t)});
+if(t==='quiz'){score=0;asked=0;$('qScore').textContent='٠ من ٠'}
+reset();
+});
+/* ---------- interaction & loop ---------- */
+let drag=null;
+fig.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY};auto=false;tAz=null;fig.setPointerCapture(e.pointerId);fig.style.cursor='grabbing'});
+fig.addEventListener('pointermove',e=>{if(!drag)return;az-=(e.clientX-drag.x)*.01;el=Math.max(-1.3,Math.min(1.3,el+(e.clientY-drag.y)*.01));drag={x:e.clientX,y:e.clientY}});
+addEventListener('pointerup',()=>{drag=null;fig.style.cursor=''});
+const ro=new ResizeObserver(()=>{const w=fig.clientWidth,h=fig.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()});ro.observe(fig);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let last=performance.now();
+function loop(now){
+const dt=Math.min(.05,(now-last)/1000);last=now;
+if(auto&&!still)az+=dt*.25;
+if(tAz!==null){let d=((tAz-az+Math.PI)%(2*Math.PI)+2*Math.PI)%(2*Math.PI)-Math.PI;const f=still?1:Math.min(1,dt*4);
+az+=d*f;el+=(tEl-el)*f;if(Math.abs(d)<.002&&Math.abs(tEl-el)<.002)tAz=null}
+const r=7.2;cam.position.set(r*Math.cos(el)*Math.sin(az),r*Math.sin(el),r*Math.cos(el)*Math.cos(az));cam.lookAt(0,0,0);
+if(Math.abs(split-splitT)>1e-4){split+=(splitT-split)*(still?1:Math.min(1,dt*5));updateClips()}
+if(mir&&plane){const t=Math.min(1,(now-mir.t0)/(still?1:1800)),e=t<.5?2*t*t:1-((-2*t+2)**2)/2;setMirror(e);if(t>=1){mir=null;mirrorDone()}}
+if(anim){const t=Math.min(1,(now-anim.t0)/(still?1:900)),e=t<.5?2*t*t:1-((-2*t+2)**2)/2;
+group.quaternion.setFromAxisAngle(cur.axis,anim.from+(anim.to-anim.from)*e);
+if(t>=1){baseAng=anim.to;anim=null;finishTurn()}}
+renderer.render(scene,cam);requestAnimationFrame(loop);
+}
+document.querySelector('#sum tbody').innerHTML=S.map(s=>`<tr><td><b>${s.name}</b></td><td class="n">${s.count===INF?INF:ar(s.count)}</td><td>${s.axisTxt}</td><td class="n">${s.order===INF?INF:ar(s.order)}</td></tr>`).join('');
+build();markChip();reset();requestAnimationFrame(loop);
+}</script><footer class="kk-foot">منصة الأستاذ خالد كمال · khaled-math.surge.sh</footer><script src="/assets/kk-dock.js" defer></script><script src="/assets/kk3-sub.js"></script><script>addEventListener("load",function(){var s=document.createElement("script");s.src="/assets/kk-vc.js";document.head.appendChild(s)})</script><script src="/assets/kk-au.js" defer></script><script src="/assets/kk-pdfview.js?v=20261210b" defer></script><script id="cmp-sign-fix">(function(){
+var SKIP={SCRIPT:1,STYLE:1,TEXTAREA:1,INPUT:1,CODE:1,PRE:1,SELECT:1,OPTION:1};
+var PAIR=/[\u0660-\u0669\u06F0-\u06F9]+\s*[\u061F<>\u2264\u2265\u2260]\s*[\u0660-\u0669\u06F0-\u06F9]+/g;
+var SPLIT=/^([\u0660-\u0669\u06F0-\u06F9]+)([\s\u200f]*)([\u061F<>\u2264\u2265\u2260])([\s\u200f]*)([\u0660-\u0669\u06F0-\u06F9]+)$/;
+var R1=/^[\s\u200f\u2066\u2069]*[<>\u2264\u2265\u2260][\s\u200f\u2066\u2069]*$/;
+var R2=/[<>\u2264\u2265\u2260]/;
+var OPS=/[<>\u2264\u2265\u2260]/g;
+function marked(e){while(e){if(e.hasAttribute&&e.hasAttribute("data-cmpfix"))return true;e=e.parentElement;}return false;}
+function inNw(n){var e=n.parentElement;while(e){if(e.classList&&e.classList.contains("nw"))return true;e=e.parentElement;}return false;}
+function bdi(txt){var b=document.createElement("bdi");b.setAttribute("dir","ltr");b.style.unicodeBidi="isolate";b.textContent=txt;return b;}
+function doPair(node){
+var s=node.nodeValue,frag=document.createDocumentFragment(),last=0,m,hit=false;
+PAIR.lastIndex=0;
+while((m=PAIR.exec(s))){
+var g=SPLIT.exec(m[0]);
+if(!g)continue;
+hit=true;
+if(m.index>last)frag.appendChild(document.createTextNode(s.slice(last,m.index)));
+var sp=document.createElement("span");
+sp.setAttribute("data-cmpfix","1");
+sp.setAttribute("dir","ltr");
+sp.style.direction="ltr";
+sp.style.unicodeBidi="isolate";
+sp.appendChild(bdi(g[1]));
+sp.appendChild(document.createTextNode(g[2]+g[3]+g[4]));
+sp.appendChild(bdi(g[5]));
+frag.appendChild(sp);
+last=m.index+m[0].length;
+}
+if(!hit)return 0;
+if(last<s.length)frag.appendChild(document.createTextNode(s.slice(last)));
+node.parentNode.replaceChild(frag,node);
+return 1;
+}
+function doSingle(node){
+var s=node.nodeValue,m,last=0,frag=null;
+OPS.lastIndex=0;
+while((m=OPS.exec(s))){
+var a=s.charAt(m.index-1)||" ",b=s.charAt(m.index+1)||" ";
+if(/[0-9\u0660-\u0669\u0621-\u064aa-zA-Z\u200f]/.test(a))continue;
+if(/[0-9\u0660-\u0669\u0621-\u064aa-zA-Z\u200f]/.test(b))continue;
+if(!frag)frag=document.createDocumentFragment();
+if(m.index>last)frag.appendChild(document.createTextNode(s.slice(last,m.index)));
+frag.appendChild(bdi(m[0]));
+last=m.index+1;
+}
+if(!frag)return;
+if(last<s.length)frag.appendChild(document.createTextNode(s.slice(last)));
+node.parentNode.replaceChild(frag,node);
+}
+function fix(){
+var i,e,n=document.querySelectorAll("span.nw");
+for(i=0;i<n.length;i++){e=n[i];if(e.childElementCount===0&&R1.test(e.textContent)){e.style.direction="ltr";e.style.unicodeBidi="isolate";}}
+var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),t,pairs=[],sings=[];
+while((t=w.nextNode())){
+var p=t.parentElement;
+if(!p||SKIP[p.tagName])continue;
+if(marked(p))continue;
+PAIR.lastIndex=0;
+if(PAIR.test(t.nodeValue)){pairs.push(t);continue;}
+if(!R2.test(t.nodeValue))continue;
+if(inNw(t))continue;
+sings.push(t);
+}
+for(i=0;i<pairs.length;i++)doPair(pairs[i]);
+for(i=0;i<sings.length;i++)doSingle(sings[i]);
+}
+var T=null;
+function sched(){if(T)clearTimeout(T);T=setTimeout(fix,200);}
+function boot(){fix();new MutationObserver(sched).observe(document.documentElement,{childList:true,subtree:true,characterData:true});}
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",boot);}else{boot();}
+})();</script><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4159b54a054643b9909d2e4a38daf155"}'></script><style id="kk-deg-css">.kk-deg{font-size:.6em;line-height:0;vertical-align:baseline;position:relative;top:-.65em;margin:0 .06em;unicode-bidi:isolate;font-weight:inherit}</style><script id="kk-deg-fix">(function(){
+function run(){
+var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;
+var kill=[];
+while((n=w.nextNode())){
+if(n.nodeValue.indexOf('\u00b0')<0)continue;
+var p=n.parentElement;if(!p||p.closest('script,style,.kk-deg'))continue;
+kill.push(n);
+}
+kill.forEach(function(n){
+var t=n.nodeValue,frag=document.createDocumentFragment(),last=0;
+for(var i=0;i<t.length;i++){
+if(t.charAt(i)!=='\u00b0')continue;
+frag.appendChild(document.createTextNode(t.slice(last,i)));
+var s=document.createElement('span');s.className='kk-deg';s.textContent='\u0665';
+frag.appendChild(s);last=i+1;
+}
+frag.appendChild(document.createTextNode(t.slice(last)));
+n.parentNode.replaceChild(frag,n);
+});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();</script><style id="kk-sym2-css">.mx-pw{direction:rtl;unicode-bidi:isolate;display:inline-block;white-space:nowrap}sup.mx-sup,sup.kk-ex,sup.ex{font-size:.8em!important;line-height:0!important;vertical-align:baseline!important;position:relative!important;top:-.55em!important;transform:none!important;margin:0 .06em!important;font-weight:700!important}sup.mx-sup .mx-fr{font-size:.72em!important;line-height:1!important;vertical-align:middle!important}.mx-fr{display:inline-flex!important;flex-direction:column!important;align-items:center!important;vertical-align:middle!important;line-height:1.15!important;white-space:nowrap}.klim,.limx{display:inline-flex!important;flex-direction:column!important;align-items:center!important;vertical-align:middle!important;line-height:1.08!important;direction:rtl;unicode-bidi:isolate;white-space:nowrap}.klw{display:block!important;white-space:nowrap!important;text-align:center!important;font-size:1.3em!important;letter-spacing:.18em!important;line-height:1.1!important;transform:scaleX(1.45)!important}html body .klim .kls,html body .limx .kls{display:block!important;font-size:.72em!important;line-height:1.15!important;white-space:nowrap!important;text-align:center!important}.kk-nowrap{white-space:nowrap!important;unicode-bidi:isolate}.kk-neg{display:inline-block!important;direction:ltr!important;unicode-bidi:isolate!important;white-space:nowrap!important}.ksg,.kk-int{display:inline-block;transform:scaleX(-1)}sup.mx-sup .mx-fr>span:first-child{border-bottom:.12em solid currentColor!important;padding:0 .18em!important}</style><script id="kk-sym2">/*kk-sym2: symbols only - frac exponents, limits, sum/int mirror, neg right, ratio/pair nowrap*/
+(function(){
+var busy=false;
+function wrapText(root,re,make){
+var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[],t;
+while(t=w.nextNode()){
+var p=t.parentElement;if(!p)continue;
+if(['SCRIPT','STYLE','NOSCRIPT','TEXTAREA','OPTION'].includes(p.tagName))continue;
+if(p.closest('svg,.mx-h,.kk-nowrap,.kk-neg,.klim,.limx,.nofx,.ksg,.kk-int,.cert,.c10-seal,[class*=seal],[class*=logo]'))continue;
+re.lastIndex=0;if(re.test(t.nodeValue))nodes.push(t);
+}
+nodes.forEach(function(node){
+if(!node.parentNode)return;
+var v=node.nodeValue,frag=document.createDocumentFragment(),last=0,m,changed=false;
+re.lastIndex=0;
+while(m=re.exec(v)){
+var made=make(m,v);
+if(!made)continue;
+if(m.index>last)frag.appendChild(document.createTextNode(v.slice(last,m.index)));
+frag.appendChild(made);
+last=m.index+m[0].length;changed=true;
+}
+if(!changed)return;
+if(last<v.length)frag.appendChild(document.createTextNode(v.slice(last)));
+node.replaceWith(frag);
+});
+}
+function span(cls,text){var s=document.createElement('span');s.className=cls;s.textContent=text;return s}
+function run(){
+if(busy||!document.body)return;busy=true;
+try{
+// caret exponent in text: د^−١ -> base with raised exponent above-left
+wrapText(document.body,/([أ-ي٠-٩\)\]])\^([−-]?[٠-٩]+|[أ-ي])/g,function(m){
+var pw=span('mx-pw','');pw.appendChild(document.createTextNode(m[1]));
+var h=span('mx-h','^');pw.appendChild(h);
+var sup=document.createElement('sup');sup.className='mx-sup';
+sup.textContent=/^[−-]/.test(m[2])?m[2].slice(1)+'−':m[2];pw.appendChild(sup);return pw;
+});
+// fractional exponent written with slash inside sup -> stacked fraction, stays raised left of base
+document.querySelectorAll('sup').forEach(function(s){
+if(s.dataset.kkSym2)return;
+var m=s.textContent.trim().match(/^([٠-٩]+)\s*\/\s*([٠-٩]+)$/);
+if(m&&s.children.length===0){
+s.dataset.kkSym2='1';s.classList.add('mx-sup');
+s.innerHTML='<span class="mx-fr"><span>'+m[1]+'<span class="mx-h">/</span></span><span>'+m[2]+'</span></span>';
+}
+});
+// bare sum/integral -> mirrored Arabic form (same as kk-int engine), nowrap with following var
+wrapText(document.body,/([∑Σ∫])([ ]?)([أ-ي])?(?![أ-ي])/g,function(m){
+if(m[0]==='∑'||m[0]==='Σ'){var s=span('kk-nowrap','');var g=span('ksg',m[0]);s.appendChild(g);if(m[3])s.appendChild(document.createTextNode(m[3]));return s}
+var s2=span('kk-nowrap','');s2.appendChild(span('kk-int',m[0]));if(m[3])s2.appendChild(document.createTextNode((m[2]||'')+m[3]));return s2;
+});
+// ordered pairs and ratios: never split across lines
+wrapText(document.body,/\(\s*[−-]?[٠-٩أ-ي]+(?:[٫,][٠-٩]+)?\s*[،,]\s*[−-]?[٠-٩أ-ي]+(?:[٫,][٠-٩]+)?\s*\)/g,function(m){return span('kk-nowrap',m[0])});
+wrapText(document.body,/(?<![٠-٩أ-ي])([٠-٩]+|[أ-ي])\s*[:：]\s*([٠-٩]+|[أ-ي])(?![٠-٩أ-ي])/g,function(m){return span('kk-nowrap',m[0])});
+// negative number: sign visually right of digits (ltr isolate, digits then sign)
+wrapText(document.body,/(?<![٠-٩أ-ي\)\]]\s)[−-]([٠-٩]+(?:[٫,][٠-٩]+)?)/g,function(m,v){
+var i=m.index-1;while(i>=0&&v[i]===' ')i--;
+if(i>=0&&/[٠-٩أ-ي\)\]]/.test(v[i])&&v[m.index-1]===' ')return null;// binary minus
+return span('kk-neg',m[1]+'−');
+});
+}finally{busy=false}
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+var timer=null;
+new MutationObserver(function(){if(busy)return;clearTimeout(timer);timer=setTimeout(run,150)})
+.observe(document.documentElement,{childList:true,subtree:true});
+})();</script><script src="/assets/kk-rules-20261216.js" defer></script><link rel="stylesheet" href="/assets/kk-rules-20261221c.css"><script src="/assets/kk-encourage.js" defer></script><script src="/assets/kk-icons3d.js?v=20261221" defer></script><script src="/assets/kk-symbols-final.js?v=20261221" defer></script></body></html>
