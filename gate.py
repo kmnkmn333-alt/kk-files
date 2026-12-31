@@ -25,8 +25,9 @@ def check_files(d):
 
 def check_html():
     pages=0; gh=0; rawlinks=0
-    known=set()
-    for r in load()['files']: known.add(r['path'])
+    d0=load(); known=set()
+    for r in d0['files']: known.add(r['path'])
+    for m in d0.get('moved',[]): known.add(m)
     for root,dirs,files in os.walk(ROOT):
         dirs[:] = [x for x in dirs if x not in ('.git','node_modules')]
         for f in files:

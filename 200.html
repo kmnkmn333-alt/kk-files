@@ -1,0 +1,26 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>منصة الأستاذ خالد كمال</title>
+<style>body{font-family:Tajawal,Tahoma,Arial,sans-serif;background:#06222e;color:#f6efdc;text-align:center;padding:40px 18px;margin:0}
+a.b{display:inline-block;background:#f7c14b;color:#06222e;text-decoration:none;font-weight:800;border-radius:12px;padding:12px 18px;margin-top:14px}</style>
+</head><body>
+<p id="s">جاري تحويلك…</p>
+<a class="b" id="l" href="/oman/">الصفحة الرئيسية</a>
+<script>
+(function(){
+ var p=location.pathname, ext=(p.split('.').pop()||'').toLowerCase();
+ var FILE=/^(pdf|zip|rar|docx?|pptx?|xlsx?|mp4|mp3|webp|png|jpe?g|gif|svg|woff2?)$/;
+ var JSD='https://cdn.jsdelivr.net/gh/kmnkmn333-alt/kk-files@main';
+ var s=document.getElementById('s'), l=document.getElementById('l');
+ function go(u){s.textContent='جاري تحويلك للملف…';l.href=u;l.textContent='اضغط هنا لو الملف مش بيفتح';
+  try{location.replace(u)}catch(e){}
+  var m=document.createElement('meta');m.httpEquiv='refresh';m.content='0;url='+u;document.head.appendChild(m);}
+ function nf(){s.innerHTML='<b>الصفحة مش موجودة</b><br>يمكن اللينك قديم أو مكتوب غلط.';l.href='/oman/';l.textContent='الصفحة الرئيسية';}
+ if(!FILE.test(ext)){nf();return}
+ s.textContent='جاري التحقق…';
+ fetch('/moved.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+   if((d.moved||[]).indexOf(p)>=0){go(JSD+p)}else{nf()}
+ }).catch(function(){go(JSD+p)});
+})();
+</script>
+</body></html>
